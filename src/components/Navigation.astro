@@ -4,18 +4,20 @@ const { pathname } = Astro.url;
 const navItems = [
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
+    { label: "Privacy", href: "/privacy" },
+    { label: "Terms", href: "/terms" },
 ];
 ---
 
 <header
-    class="relative z-10 flex items-center justify-between px-10 py-6 backdrop-blur-xl bg-black/10 border-b border-white/10"
+    class="relative z-10 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 px-6 sm:px-10 py-6 backdrop-blur-xl bg-black/10 border-b border-white/10"
 >
     <div class="font-logo text-xl tracking-wider">
         DEEP SPACE <span class="opacity-70">CARTEL</span>
     </div>
 
     <nav
-        class="flex gap-8 text-xl lg:text-sm uppercase tracking-widest opacity-80"
+        class="flex flex-wrap gap-x-6 gap-y-2 sm:gap-x-8 text-base lg:text-sm uppercase tracking-widest opacity-80"
     >
         {
             navItems
