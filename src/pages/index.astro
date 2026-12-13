@@ -8,7 +8,7 @@ const quote =
 	"He would neither go towards the feeding grounds at the edge of the ice nor return to the colony";
 ---
 
-<Layout title="Deep Space Cartel">
+<Layout title="Deep Space Cartel · Applicathor and Hiring Pulse">
 	<section class="relative h-screen w-full overflow-hidden">
 		<div
 			class="absolute inset-0 bg-cover bg-center bg-fixed"
@@ -22,5 +22,34 @@ const quote =
 		<Naviation />
 		<Hero quote={quote} />
 		<Footer />
+	</section>
+
+	<section id="applicathor" class="mx-auto max-w-3xl px-6 pt-20 pb-32 leading-relaxed">
+		<h2 class="font-logo text-2xl tracking-wider">Applicathor</h2>
+		<p class="mt-4 text-lg opacity-90">
+			Applicathor is our job-matching app. It reads job postings from companies' own public job boards, across
+			30+ hiring platforms, and shows each person the openings that fit their CV, the moment they go up.
+			Employers get their jobs in front of the people they fit.
+		</p>
+		<p class="mt-4 opacity-90">
+			<a class="underline underline-offset-4" href="https://pulse.deepspacecartel.com/">Hiring Pulse</a> is its
+			waitlist: a live view of the jobs being posted and closed around the world, where job seekers and employers
+			join the line for the app.
+		</p>
+
+		<h3 class="mt-10 text-lg font-semibold">Signing in with Google</h3>
+		<p class="mt-3 opacity-90">
+			Hiring Pulse and Applicathor let you sign in with your Google account, through our sign-in service at
+			id.deepspacecartel.com. We ask Google only for your email address and your account's ID, and we use them only
+			to create your account, keep your place on the waitlist and sign you back in. We don't read anything else from
+			your Google account, we don't post anything, and we don't sell your data or show ads.
+		</p>
+		<p class="mt-6 opacity-90">
+			<a class="underline underline-offset-4" href="/privacy">Privacy Policy</a>
+			<span class="mx-2 opacity-50">·</span>
+			<a class="underline underline-offset-4" href="/terms">Terms of Service</a>
+			<span class="mx-2 opacity-50">·</span>
+			<a class="underline underline-offset-4" href="mailto:ceo@deepspacecartel.com">ceo@deepspacecartel.com</a>
+		</p>
 	</section>
 </Layout>
